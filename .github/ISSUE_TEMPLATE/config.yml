@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ZARYZ_Connect Community Support
+    url: https://github.com/ZARYZ_Connect-opensource/ZARYZ_Connect/discussions
+    about: Ask questions or discuss features here
+  - name: Documentation
+    url: https://ZARYZ_Connect-opensource.github.io/ZARYZ_Connect-docs/
+    about: Check the official ZARYZ_Connect documentation
